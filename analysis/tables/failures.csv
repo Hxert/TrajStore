@@ -1,0 +1,3 @@
+method,stage,phase,classification,resolved,replacement_attempt
+duckdb,build,,,,
+ts_flat_no_text,sensitivity_build,format_conversion,infrastructure_disk_space_exhaustion,True,actions/build_ts_flat_no_text_recovery1

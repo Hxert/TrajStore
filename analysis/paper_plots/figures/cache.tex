@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=3 by 1,horizontal sep=1.2cm},
+  paperaxis,width=0.28\textwidth,height=4.1cm,
+  xmode=log,log basis x=2,xtick={128,512,1024,2048},
+  xticklabels={128,512,1024,2048},x tick label style={rotate=35,anchor=east},
+  xlabel={Cache budget (MiB)}]
+\nextgroupplot[title={(a) Global text retrieval},ylabel={Elapsed time (s)},ymin=0,ymax=11,
+  legend style={at={(0.5,1.25)},anchor=south,legend columns=2}]
+\addplot[dline] table[x=budget,y=dagsearch,col sep=comma]{generated/cache.csv};
+\addplot[fline] table[x=budget,y=flatsearch,col sep=comma]{generated/cache.csv};
+\legend{DAG,Flat}
+\nextgroupplot[title={(b) Unit-reuse aggregation},ylabel={Elapsed time (s)},ymin=0,ymax=38]
+\addplot[dline] table[x=budget,y=dagreuse,col sep=comma]{generated/cache.csv};
+\addplot[fline] table[x=budget,y=flatreuse,col sep=comma]{generated/cache.csv};
+\nextgroupplot[title={(c) Post-query residency},ylabel={Proportional set size (GiB)},ymin=0,ymax=3.2]
+\addplot[dline] table[x=budget,y=dagpss,col sep=comma]{generated/cache.csv};
+\addplot[fline] table[x=budget,y=flatpss,col sep=comma]{generated/cache.csv};
+\end{groupplot}
+\end{tikzpicture}

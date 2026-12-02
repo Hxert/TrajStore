@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/polyuiislab/AgentFootprint",
+  "commit": "fb32377518353898a3600ba871639854dc6a4389",
+  "source": "src/cas_compactor.py",
+  "source_git_blob": "f8b23575ec3351d8c6eea77a5fac49cb8c9e653a",
+  "license": "MIT",
+  "retrieved_local_date": "2026-11-02",
+  "modified": false,
+  "usage": "CAS, externalize_json and restore_json called directly by our query adapter; original sandbox main is not executed."
+}

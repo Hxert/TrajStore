@@ -1,0 +1,18 @@
+{
+  "action": "gate",
+  "passed": true,
+  "exit_code": 0,
+  "host_config": {
+    "NanoCpus": 8000000000,
+    "CpusetCpus": "0-7",
+    "Memory": 17179869184,
+    "MemorySwap": 17179869184,
+    "NetworkMode": "none",
+    "ShmSize": 12884901888
+  },
+  "started_utc": "2026-11-11T10:40:34.855890+00:00",
+  "finished_utc": "2026-11-11T10:40:44.821077+00:00",
+  "image": "sha256:c6bb76822f994bbe1f828875330f85c78f6ef1cf356835fb72f3238ba277af78",
+  "scope": "Packaged frozen workers and minimal baseline import closure; synthetic fixture only",
+  "network": "none"
+}

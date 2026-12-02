@@ -1,0 +1,26 @@
+[workspace]
+members = ["crates/trajstore-core", "crates/trajstore-cli"]
+resolver = "2"
+
+[workspace.package]
+version = "0.5.3"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value", "unbounded_depth"] }
+sha2 = "0.10"
+crc32fast = "1"
+uuid = { version = "1", features = ["v4", "serde"] }
+zstd = "0.13"
+thiserror = "2"
+clap = { version = "4", features = ["derive"] }
+tempfile = "3"
+redb = "=4.4.0"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+

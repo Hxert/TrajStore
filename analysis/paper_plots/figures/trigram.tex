@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\begin{axis}[paperaxis,width=\columnwidth,height=4.1cm,ybar,/pgf/bar width=7pt,
+  ylabel={T03 total (s)},ymode=log,ymin=1,ymax=200,xtick=data,
+  xticklabels={D512,D2048,F512,F2048},
+  legend style={at={(0.5,1.02)},anchor=south,legend columns=2}]
+\addplot[fill=dagblue,draw=dagblue] table[x=x,y=on,col sep=comma]{generated/trigram.csv};
+\addplot[fill=flatorange!65,draw=flatorange] table[x=x,y=off,col sep=comma]{generated/trigram.csv};
+\legend{Trigram on,Trigram off}
+\end{axis}
+\end{tikzpicture}

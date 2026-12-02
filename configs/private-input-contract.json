@@ -1,0 +1,14 @@
+{
+  "dataset": "private_agent_scale_v2",
+  "seed": 1701,
+  "tier": 1000,
+  "calls": 62089,
+  "prepared_calls_sha256": "bac6235f7ce5de863df9d15f9f0f7d70c828b82c21e7860d95f3fa1ff76cbbba",
+  "input_sha256": {
+    "input_validation.json": "f877a8c523e92d702de1960a54527d7dc78bf68ee6d92e6fa99e42ccee71fcf7",
+    "oracle.json": "533bd7bcefb83ad946154c95855000d305665c4181fb89de1c917d1382e40ebb",
+    "sensitivity_queries.json": "0d617c1364d9e3db9e491b72bae887668a04c077da5f862b5d94a4ab1eedd547",
+    "workload.json": "fe1ac24fc99da8611a36cca0948cabbcfcb32bdc3bad816bf2e639b3babbfd06"
+  },
+  "input_availability": "Private inputs intentionally not distributed; supply the exact authorized prepared cohort and frozen query/oracle files externally."
+}

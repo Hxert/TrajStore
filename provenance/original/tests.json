@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "gate_complete_output_checks": 1140,
+  "rust_full_suite": "native_tests.log and linux_build.log",
+  "latest_cache_interfaces": "cache_interface_tests.log: 11 core tests passed; cache_interface_check.log and linux_cache_build.log final successful checks/build",
+  "source_gate_failure": "gate_start1.log: transient truncated bind-mount script before any fixture execution; complete file verified and second gate passed"
+}

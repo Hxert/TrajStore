@@ -1,0 +1,11 @@
+/target/
+/.runs/
+/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+/analysis/paper_plots/plots.pdf
+/analysis/paper_plots/*.aux
+/analysis/paper_plots/*.fdb_latexmk
+/analysis/paper_plots/*.fls

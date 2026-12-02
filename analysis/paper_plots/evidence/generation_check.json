@@ -1,0 +1,39 @@
+{
+  "complete": true,
+  "input_sha256": "12cc3352702addcaed2a009cd1a0d6f35114422350286a4dacfcf461093c06b5",
+  "configurations": 13,
+  "successful_configurations": 12,
+  "task_families": 18,
+  "text_instances": 12,
+  "sensitivity_settings": 18,
+  "macros": {
+    "CallCount": "62,089",
+    "SessionCount": "1,000",
+    "LogicalGiB": "32.81",
+    "SourceGiB": "6.81",
+    "DagGiB": "4.31",
+    "PGSharedGiB": "4.00",
+    "DagSearch": "10.67",
+    "PGSearch": "19.07",
+    "SearchSpeedup": "1.79",
+    "SearchReduction": "44.0",
+    "MemoryReduction": "56.4",
+    "DiskOverheadPG": "7.6",
+    "CanonicalReduction": "7.62",
+    "DagReuse": "26.81",
+    "PGReuse": "8.72",
+    "CacheGain": "27.2",
+    "TextHits": "1,025,710"
+  },
+  "generated_sha256": {
+    "cache.csv": "9f504b19f4eae18579bb712ef2be3a1d210c823387e7c8d4afc092931be87370",
+    "components.csv": "caaec3e6ae7ef1a5d4726f60e7b64280c1b7e99655c1537e8814d7b41536829a",
+    "literals.csv": "7f5ba650411257b35aed6e1cb925f35522189a5a452ed5adce0a61dd809ac330",
+    "lookup_rows.tex": "8474c247871681d46e240e5577830befaf839f7de94c91c4cac3f5e0c9a687d5",
+    "main.csv": "134a30365232544d207f237054c0e8db1d0177bde8d8265cce8b5ce1b396afac",
+    "main_rows.tex": "dc925f124844701e394d64c17de47f19d4a565e1a08a8cd5acc161cc23bb3483",
+    "numbers.tex": "4d6c5e2f71954f26180fde69ba67f95901c4a67ba9ef2b156666eb63ce3d5d7d",
+    "task_rows.tex": "fb0ff4f4a3962e9ca0732a332b9122b423553449b94a7a6beb3696ce61585ec6",
+    "trigram.csv": "8a5e7872199b4e69019d22ca761095c4326ca395f64dbfef8cc89fe1bd31c38b"
+  }
+}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[font=\footnotesize,anchor=west] at (0,2.3) {Recorded input snapshots};
+\node[flowbox,text width=6.8cm,anchor=west] (a) at (0,1.65)
+  {Call 101: $[\texttt{A},\texttt{request timed\_out}]$};
+\node[flowbox,text width=6.8cm,anchor=west] (b) at (0,0.8)
+  {Call 102: $[\texttt{A},\texttt{request timed\_out},\texttt{B},$\\
+   $\texttt{request timed\_out}]$};
+\node[flowbox,fill=lightgreen,text width=2.15cm,anchor=west] (s) at (0,-0.55)
+  {One shared string $s$\\\texttt{request timed\_out}};
+\node[flowbox,fill=grayfill,text width=3.7cm,anchor=west] (p) at (3,-0.55)
+  {Placement relation $P(s)$\\
+  path 1: calls $\{101,102\}$\\path 3: call $\{102\}$};
+\draw[flowarrow] (b.south) -- ++(0,-0.3) -| (s.north);
+\draw[flowarrow] (s) -- (p);
+\node[font=\fontsize{8}{9}\selectfont,align=center] at (3.5,-1.5)
+  {Query \texttt{timed\_out}: one value check, three hits at offset 8.};
+\end{tikzpicture}

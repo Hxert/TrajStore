@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+\begin{axis}[paperaxis,width=\columnwidth,height=4.2cm,ybar stacked,
+  /pgf/bar width=28pt,xtick={0,1},xticklabels={DAG,Flat},ylabel={Serving storage (GiB)},
+  ymin=0,ymax=4.8,enlarge x limits=0.8,
+  legend style={at={(0.5,-0.18)},anchor=north,legend columns=3,font=\fontsize{8}{9}\selectfont}]
+\addplot[fill=dagblue,draw=white] table[x=x,y=lookup,col sep=comma]{generated/components.csv};
+\addplot[fill=flatorange,draw=white] table[x=x,y=text,col sep=comma]{generated/components.csv};
+\addplot[fill=pqgreen,draw=white] table[x=x,y=values,col sep=comma]{generated/components.csv};
+\addplot[fill=pgpurple!65,draw=white] table[x=x,y=catalogs,col sep=comma]{generated/components.csv};
+\addplot[fill=gray!50,draw=white] table[x=x,y=structural,col sep=comma]{generated/components.csv};
+\addplot[fill=black!20,draw=white] table[x=x,y=other,col sep=comma]{generated/components.csv};
+\legend{Lookup,Text records,Value pages,Catalogs,Structural,Other}
+\end{axis}
+\end{tikzpicture}

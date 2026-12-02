@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+  "platform": "Darwin arm64",
+  "tests_passed": 81,
+  "tests_failed": 0,
+  "counts": {
+    "cli_capacity": 2,
+    "cli": 10,
+    "core_unit": 35,
+    "analytics": 3,
+    "core_capacity": 4,
+    "index_repack": 2,
+    "runtime_cache": 1,
+    "search": 11,
+    "storage": 10,
+    "workload": 3
+  },
+  "test_flags": [
+    "--offline",
+    "--locked",
+    "--workspace",
+    "--all-features"
+  ],
+  "release_build_passed": true,
+  "release_default_features": true,
+  "release_binary_sha256": "f65e4581da7eb81a9a9b82d36dff1fc7eb129b6a7c3fc8da9d618f2b858b9bb5",
+  "binaries_distributed": false
+}

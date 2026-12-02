@@ -1,0 +1,16 @@
+{
+  "engine": "0.5.3",
+  "layout": "ts_dag",
+  "representation_control": "ts_flat",
+  "plan": "auto",
+  "text_index": true,
+  "page_cache_mib": 512,
+  "lookup_cache_mib": 64,
+  "retain_cache": true,
+  "prepare_analytics": true,
+  "cpus": 8,
+  "total_memory_gib": 16,
+  "postgres_server_and_client_share_total": true,
+  "main_parameter": "page_cache_mib",
+  "memory_is_budget_not_rss_limit": true
+}

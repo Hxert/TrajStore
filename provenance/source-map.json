@@ -1,0 +1,660 @@
+{
+  "created_utc": "2026-11-11T10:36:51.207248+00:00",
+  "experiment": "private_recovery_1000_sensitivity_v1",
+  "engine_version": "0.5.3",
+  "files": [
+    {
+      "path": "Cargo.lock",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/Cargo.lock",
+      "sha256": "fec09c49e5a1848a874b55efc3887cd7eb678e1366955f820a7b41736ef62b15",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "Cargo.toml",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/Cargo.toml",
+      "sha256": "caa6add4d8b24959e36a0e204de757977d10d3777f0b13c68889993d5a1c86ff",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/analytical_tables.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/analytical_tables.py",
+      "sha256": "b75fc84d65c0209a99fb2f1fc7eac2d8632008dc45b025321e3cb35d17039ca6",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/benchmark_recovery.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/benchmark_recovery.py",
+      "sha256": "15addb1eaa4c0b0a0ffb20eb7d20249999d823f7fca9c7ac879e7bc898e99379",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/rstore_layout.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/rstore_layout.py",
+      "sha256": "fe69c4e5371bfb8d8a9b1e9bb9c72f15dbded9dd26da053c4742d3450d9f101d",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/test_benchmark_recovery.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/test_benchmark_recovery.py",
+      "sha256": "8f9cc938b2dfe4a4615bd3af9774ccd372714ab3f732e7a2786d8320ca47a79f",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/trajectory_analytics.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/trajectory_analytics.py",
+      "sha256": "761feab67a97d4777344834491fe8e8d047514e904a46bf279f7872d9bc00255",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/trajectory_backends.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/trajectory_backends.py",
+      "sha256": "e6ea4fb8d614032bb63f52ca9cdd2f113f1b7adeb51a7b0e19dea591bb4b421f",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/trajectory_bench.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/trajectory_bench.py",
+      "sha256": "81d377171a5e818e9b91aecd4f514be4c2a19834856f90d4ca620e8f77a96fb8",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/trajectory_core.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/trajectory_core.py",
+      "sha256": "24beea6911358bc2b05f21da5991e7b63280c7e1a7678e4afa39ab547705f725",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/trajectory_paper_backends.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/trajectory_paper_backends.py",
+      "sha256": "b50319d6488185b17f73e77a3e4582f661b829a9a5271eea953cb1110e7e07ca",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/trajectory_paths.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/trajectory_paths.py",
+      "sha256": "c3a71da45e9fa071dd3c0c7a5e95f69dd23931076ed9bf76b39923366d350d34",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/trajectory_prepare.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/trajectory_prepare.py",
+      "sha256": "f6d8dba2acc4c45bd19c8ac92bf5b427b466133196ac4e272774e9e60ebfb36c",
+      "role": "measured_baseline_or_correctness_dependency",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/vendor/agentfootprint/LICENSE",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/vendor/agentfootprint/LICENSE",
+      "sha256": "08612799af571940a5f4d4ad1cca87801df5025ca6e7505738fd6055aa67b90c",
+      "role": "third_party",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/vendor/agentfootprint/PROVENANCE.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/vendor/agentfootprint/PROVENANCE.json",
+      "sha256": "5e23d4a5085c4b5683de0e3473a85df756666772b6e96009be4e5249289128c9",
+      "role": "third_party",
+      "modified": false
+    },
+    {
+      "path": "benchmark/baselines/scripts/vendor/agentfootprint/cas_compactor.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_baseline/scripts/vendor/agentfootprint/cas_compactor.py",
+      "sha256": "075fc83c68f00270ada0eef75b87340a62e1bd2b3194919765992aee8b13762e",
+      "role": "third_party",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/baseline.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/baseline.py",
+      "sha256": "ab9e411cdd58197480024d8f15803f7c35d3b4b9c3f3cef93d124765886607f5",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/common.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/common.py",
+      "sha256": "c7708d2955f3988aff4a9c8319ef519bb0366e87f2a6aafe206071e78c05e352",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/experiments/private_scale_v1/native_conversion.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/experiments/private_scale_v1/native_conversion.py",
+      "sha256": "2a8280cc5ec38a6f323f737ecc4579d913972db98560c4c73f30fe05a4e3e600",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/finalize.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/finalize.py",
+      "sha256": "c02d817f0517218d24f6b79c6b3dda0450387d70b092c1b50987fa5054915dff",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/gate.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/gate.py",
+      "sha256": "0c79d115b6f8056647f0d4bfc38d9c5b7fe72fbf679881f45570e60ca1561437",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/matched_workload.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/matched_workload.py",
+      "sha256": "b61ad6ca96a933d6b45990a21a90c07e05782ff82092eff08f16a751967f0da4",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/native_worker.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/native_worker.py",
+      "sha256": "9c380209ace4bf0e66b44f4bb73546d4f5ae54162f08cd0f106721fd169d1c4c",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/observer.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/observer.py",
+      "sha256": "d910ab3370c3b4ae062a7bc1c8bf1cd16e320a8d2683f3cc479332c8b5c992f4",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/prepare_inputs.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/prepare_inputs.py",
+      "sha256": "406f5d60036ba65e98f5f3bdba8df1bf8e942f9f04eafa7188df7b96ee42e162",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/report.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/report.py",
+      "sha256": "d32cbe16284b5fde06c42d7aaaa15151eafaee5e839705f3b012560727d1bbcd",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/resident_common.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/resident_common.py",
+      "sha256": "947d1abb7546ce330b03ccf0c31f4cd79c72d7473e8512ee0e2a55e708cda2f7",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/run.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/run.py",
+      "sha256": "7503ffb4e3fd25826e87ec43df5aee9630788f1bd97e3834504010d63afbbae2",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/runtime.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/runtime.py",
+      "sha256": "86e3dfeb7b5469666e9c4eb12a55e8c15689a7ae9884f5139feffcc6ec2363e6",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "benchmark/harness/scripts/trajectory_core.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_harness/scripts/trajectory_core.py",
+      "sha256": "24beea6911358bc2b05f21da5991e7b63280c7e1a7678e4afa39ab547705f725",
+      "role": "measured_harness",
+      "modified": false
+    },
+    {
+      "path": "crates/README.md",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/README.md",
+      "sha256": "20cfcd057d8ea8ead3f081ec22e6854bfd06a5842e756c9086da92950a5f7e46",
+      "role": "measured_engine",
+      "modified": true,
+      "artifact_sha256": "abc92dfb6dc89a9c6d4994d098654516b733ca72cd1515ab8e3f8b8b3ea5f506",
+      "change": "Documentation only: remove obsolete release commands and machine-local links; no Rust or Cargo changes."
+    },
+    {
+      "path": "crates/trajstore-cli/Cargo.toml",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-cli/Cargo.toml",
+      "sha256": "703b2e838c71e3e0f93a95e37e06f1bed15179f568c71fb96b0760d1634fbb55",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-cli/src/main.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-cli/src/main.rs",
+      "sha256": "6aa4296fba078a4de63eb35f2ec4e9d7b085167f556152f7a91fbc38cee83f55",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-cli/tests/capacity.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-cli/tests/capacity.rs",
+      "sha256": "2af92ab1377c8579f0867879db92383578426d19d7e9cbc9c3ca270c8d04d179",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-cli/tests/cli.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-cli/tests/cli.rs",
+      "sha256": "f4ae715be74473c463d13544a9d665ccfba6aa81389f24db14e5bdf2d982924c",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/Cargo.toml",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/Cargo.toml",
+      "sha256": "2bcaa17419752b4fd827b8b12d648720360c337e71a7108bd0b48f35d926e5ea",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/analytics.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/analytics.rs",
+      "sha256": "4482d991ac45f3bb64ac2bf617b8d81423f2cfaabb7bcc070ac1b3e53c5b4ce0",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/api.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/api.rs",
+      "sha256": "7afd02f33c174a15bd1b0e6c2139874a0adfe90b754afee188c628a05199eb4a",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/cache.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/cache.rs",
+      "sha256": "59f806e37d380f4dd05bb8b8196ac826a2945b5eaa94dbf9d6ac62870656cbe3",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/catalog.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/catalog.rs",
+      "sha256": "b427d936180158ab49b838816981e95eae6af7dfaab2857ad206bb7b3ae7f6b7",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/codec.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/codec.rs",
+      "sha256": "f008c3fb4d7b271226106f505ae1b53583d26ad4bd764a19f93aaa010243b06c",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/error.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/error.rs",
+      "sha256": "8df6a240bff30edc043175c6f9dc7edef1caba3de67300e15dfed05f3254713e",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/format.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/format.rs",
+      "sha256": "b91ca4c22932b4e9a7d340183b20bbfc58a4bf5d0f7b49a40a2179bd30da0f23",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/index_repack.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/index_repack.rs",
+      "sha256": "75e6c437f8f4517c4c4bb0b6565059bfb02f63f906f973c6f604466b3560922f",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/journal.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/journal.rs",
+      "sha256": "70189115ff0dc4d8e7c064a20a36031f20af93fcaf7d6da7df528b66ee1deb84",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/lib.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/lib.rs",
+      "sha256": "1eaf99ce170227dda068f73f409ac80f816b639dc046e19cd2341ac15cb49a44",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/lookup_blocks.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/lookup_blocks.rs",
+      "sha256": "9cfbf16aa89267e79c324e8bced4a0effa512c03447be9eaad5b4e72dbe97e55",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/lookup_codec.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/lookup_codec.rs",
+      "sha256": "88894e96ad630ffb6af71823f52d8c2616267960c0bf346936e7442f623c6761",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/node.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/node.rs",
+      "sha256": "a7df119b0b3daddddbc7987a801d5ccb873dfb887035fa21017f432603f5479e",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/paged.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/paged.rs",
+      "sha256": "2c3e8c9c1ea67674e9acfc0de8d27a5d8a4cf09d4c85fcb72ec8c89abca180bc",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/placements.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/placements.rs",
+      "sha256": "498515a2ad621fd30c0f730c62dbee1df1cb9bf3ae9c015c2247a9a07704cfae",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/positions.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/positions.rs",
+      "sha256": "301de05def7aa284cc354387320666350c63614fd551448fcc743e156613fff4",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/search.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/search.rs",
+      "sha256": "d34c5e28ef2bda7644e9299b866d0fc0ee1344ee94ce48de4fc6c8872acb9f54",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/sort.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/sort.rs",
+      "sha256": "9b6ba05b30e0fd060cbb24b099d94ca04b9912a1d00dd98a12e2f0b825fd34a3",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/store.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/store.rs",
+      "sha256": "f23aaebc97e7a8edd268ac2deab9486065275608491fd3cc153fc329756064a9",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/store_regression.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/store_regression.rs",
+      "sha256": "262b298a4d6bcf7dba9e0306519040261a04d322f77082b1084d2b08e2dc1636",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/text_index.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/text_index.rs",
+      "sha256": "771af6357a9c44ae476a872b1f697254c337afae8dcb46aadf1d78012e948d27",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/src/workload.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/src/workload.rs",
+      "sha256": "24e8253cebd4d499450a077ccffc44687cfc7d08a795e1a05a8f93dba20c5e80",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/tests/analytics.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/tests/analytics.rs",
+      "sha256": "903a995d56ca4ca25daa887782f24f396d655c6fa2cf5fae48ddae4488b1b307",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/tests/capacity.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/tests/capacity.rs",
+      "sha256": "0fc03a7d7c0b6f6b44e46e1ae2d616a5c31823a7ea93bc78a63d8fd1afbdaa87",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/tests/index_repack.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/tests/index_repack.rs",
+      "sha256": "2c63beb113421be0142921664128924b75b322d6e9cf39ae1e0c0aa8983e80a1",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/tests/runtime_cache.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/tests/runtime_cache.rs",
+      "sha256": "7281fbc9d784f2155bbff5e1dc084de1b9e31a85087073821b050145ac6a4aba",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/tests/search.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/tests/search.rs",
+      "sha256": "ce7c21c90fa7063a21da567a591711e650d4a69368c45cee466576b0d3605733",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/tests/storage.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/tests/storage.rs",
+      "sha256": "a4b9d1525059fb069cc74426b40d6f769762df8c5244a53c46bfccfd19da62ed",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "crates/trajstore-core/tests/workload.rs",
+      "source": "results/private_recovery_1000_sensitivity_v1/frozen_engine/crates/trajstore-core/tests/workload.rs",
+      "sha256": "492690fbc7b53d0185d8cfdfe05489cd9ee81dcd157d7368af77b3b1458fa5a9",
+      "role": "measured_engine",
+      "modified": false
+    },
+    {
+      "path": "environment/images.lock.env",
+      "source": "environment/images.lock.env",
+      "sha256": "89bb97e5277e7278f5fc431ec67f07c8667be63198b431a4a31751bfdc95f181",
+      "role": "recorded_environment",
+      "modified": false
+    },
+    {
+      "path": "environment/original-requirements.lock",
+      "source": "environment/requirements.lock",
+      "sha256": "c3974115d5e0b0b3e6a09ae6e1a13294de63197e34f631778c9e6026b1a9e8b7",
+      "role": "recorded_environment",
+      "modified": false
+    },
+    {
+      "path": "examples/basic/search.json",
+      "source": "examples/search.json",
+      "sha256": "fa3b666964d38915b6037575678ad92cecdde7539511f14f4e3eaea124db8f86",
+      "role": "public_synthetic_example",
+      "modified": false
+    },
+    {
+      "path": "examples/basic/tail.json",
+      "source": "examples/tail.json",
+      "sha256": "10dbc29078d6dc2ef6c17fbcb82d509807a212b0cb2dedd4371136c5678e9102",
+      "role": "public_synthetic_example",
+      "modified": false
+    },
+    {
+      "path": "examples/basic/trajectories.jsonl",
+      "source": "examples/trajectories.jsonl",
+      "sha256": "7bacdb201abd36b09cb8a215a07a5f6f45682b89b6d2d72429e2bac8a69adab7",
+      "role": "public_synthetic_example",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/baseline_sha256.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/baseline_sha256.json",
+      "sha256": "16132b1664a351e6f3f659691f0f16f917de8017b5a50c8ac7e7aeb0a60175a2",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/binary_sha256.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/binary_sha256.json",
+      "sha256": "c94313d59bc40167d19d3fbf8f140d49b33b00c75b8a6c5b619926ba9bcbfe2c",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/completion_audit.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/completion_audit.json",
+      "sha256": "6b56efd08a618d50b88b7856f859a3c7b52c722deb6058a12832de39f84cd293",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/engine_sha256.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/engine_sha256.json",
+      "sha256": "e5bb42d7792cae7155c0de7a9af74fa8b0004f01aa370c191939add773528c6e",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/harness_sha256.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/harness_sha256.json",
+      "sha256": "3d643dec64c38d81b0bcca642c0582fd034f4cd9cad2b24437e879ccd3b5c9c0",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/images.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/images.json",
+      "sha256": "28c3313aab7a2dedad0150dc802e6cc9f00c68a52d22565e77adadd415f752cc",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/input_sha256.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/input_sha256.json",
+      "sha256": "87fdde4d1e8d6f23aa27d1681907ff7f040005ecd748400a393d09e90b5f12bb",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/protocol.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/protocol.json",
+      "sha256": "b6674ae4f18795c003ff6e8b37878b97da2f9d935c57470688437862e263599a",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/protocol_sha256.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/protocol_sha256.json",
+      "sha256": "15adca97fa93527cec1eb37ab3aa9aca97b000355b170eb4a241201ca69d7931",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/tests.json",
+      "source": "results/private_recovery_1000_sensitivity_v1/tests.json",
+      "sha256": "c7c1609796760f3aa18998462ef1eae96da24ef95ddaed98400179d6770ea655",
+      "role": "recorded_provenance",
+      "modified": false
+    },
+    {
+      "path": "provenance/original/measured-image.Dockerfile",
+      "source": "results/private_recovery_1000_sensitivity_v1/bin/Dockerfile",
+      "sha256": "b9606ccda5eaac0d1fc68a1f37f4f3ad1fd43bbaee15d39aefb346b8aa158f64",
+      "role": "historical_image_recipe",
+      "modified": false
+    },
+    {
+      "path": "analysis/rebuild_private_report.py",
+      "source": "results/private_recovery_1000_sensitivity_v1/presentation_sources/presentation_report.py",
+      "sha256": "69fa9f2498c4db649f419bf22d393109bda90fe40fdcaf5a36361582f5f2bddc",
+      "role": "final_recorded_reporting_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/figures/styles.tex",
+      "source": "paper/trajstore_icde/figures/styles.tex",
+      "sha256": "a0c5db0a282f8a8dbca39c60ee349087758a2a4ded78889a88e71f4acee484e9",
+      "role": "original_complete_workload_figure_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/figures/literals.tex",
+      "source": "paper/trajstore_icde/figures/literals.tex",
+      "sha256": "433b0d59827a763c539cddbaa464acfb8fcefcc679b848bcc5b142e3dec58a47",
+      "role": "original_complete_workload_figure_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/figures/cache.tex",
+      "source": "paper/trajstore_icde/figures/cache.tex",
+      "sha256": "da962e93865df48a8f5989d0d531376e0727859596669587cd531090139dfc98",
+      "role": "original_complete_workload_figure_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/figures/architecture.tex",
+      "source": "paper/trajstore_icde/figures/architecture.tex",
+      "sha256": "284e35403b1619311f4fdf59a008419eee228833e512518f2d600a096724f471",
+      "role": "original_complete_workload_figure_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/figures/sharing.tex",
+      "source": "paper/trajstore_icde/figures/sharing.tex",
+      "sha256": "ca35552197cac62c62c988f88769a1e1c1a8b7ec59da4613e62abc461f42ad5c",
+      "role": "original_complete_workload_figure_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/figures/trigram.tex",
+      "source": "paper/trajstore_icde/figures/trigram.tex",
+      "sha256": "ab2e74797e4e2585c5f7b55235830d78827cd7f93f3b0049e81e0e42c3990485",
+      "role": "original_complete_workload_figure_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/figures/query_totals.tex",
+      "source": "paper/trajstore_icde/figures/query_totals.tex",
+      "sha256": "3af7a35ae3ef1d574e7dffeccf83cf459d2a2c57da84d9cc7f65df8f980af028",
+      "role": "original_complete_workload_figure_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/figures/resources.tex",
+      "source": "paper/trajstore_icde/figures/resources.tex",
+      "sha256": "8d1e5c847beff5b850c4938778d2f618d3502953d5f574e83f13b23c30944630",
+      "role": "original_complete_workload_figure_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/figures/components.tex",
+      "source": "paper/trajstore_icde/figures/components.tex",
+      "sha256": "ec776cea71edb48e3b2bfb2db6c2f00d4e0619127d9064355c18d0a626d95e4d",
+      "role": "original_complete_workload_figure_code",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/scripts/prepare_evidence.py",
+      "source": "paper/trajstore_icde/scripts/prepare_evidence.py",
+      "sha256": "8abd0928c2a95a99dbc80e9e184bc3f5f1afbebb8affdaa6778430d1a4db5237",
+      "role": "original_complete_workload_data_generator",
+      "modified": false
+    },
+    {
+      "path": "analysis/paper_plots/evidence/paper_data.json",
+      "source": "paper/trajstore_icde/evidence/paper_data.json",
+      "sha256": "12cc3352702addcaed2a009cd1a0d6f35114422350286a4dacfcf461093c06b5",
+      "role": "original_complete_workload_aggregate_evidence",
+      "modified": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Minimal transitive import closure of the measured benchmark and correctness gate.
+# Versions are from original-requirements.lock, not a new dependency upgrade.
+duckdb==2.0.0
+psutil==7.2.2
+psycopg[binary]==3.3.6
+pyarrow==26.0.0
+simplejson==3.20.2
+typing_extensions==4.16.0
+zstandard==0.25.0

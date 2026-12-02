@@ -1,0 +1,515 @@
+{
+  "time_utc": "2026-11-11T05:55:59.075943+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "name": "recorded_output_and_frozen_source_audit",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all_planned_measurements_and_verifications",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "12_main_methods_18_sensitivity_settings_2424_full_checks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "recovery_control_archive_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "executed_recovery_control_matches_archive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "controller_exited",
+      "passed": true,
+      "detail": {
+        "returncode": 1,
+        "stdout": "",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "controller_exit_code_observed_by_exec_session",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "name": "no_active_study_container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "50_action_receipts_including_retained_infrastructure_attempt",
+      "passed": true,
+      "detail": 50
+    },
+    {
+      "name": "build_agentfootprint_cas: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_agentfootprint_cas_zstd: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_duckdb: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_file_zstd: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_parquet: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_postgres: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_postgres_shared: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_rstore_bu_k1_c256: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_rstore_bu_k4_c1024: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_rstore_bu_k4_c256: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_rstore_sh_k4_c256: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_ts_dag: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_ts_dag_no_text: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_ts_flat: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_ts_flat_no_text: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "build_ts_flat_no_text_recovery1: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_agentfootprint_cas: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_agentfootprint_cas_zstd: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_file_zstd: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_parquet: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_postgres: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_postgres_shared: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_rstore_bu_k1_c256: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_rstore_bu_k4_c1024: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_rstore_bu_k4_c256: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_rstore_sh_k4_c256: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag_cache0_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag_cache1024_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag_cache128_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag_cache2048_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag_cache512_lookup512: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag_cache512_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag_cache512_lookup8: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag_no_text_cache2048_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_dag_no_text_cache512_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat_cache0_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat_cache1024_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat_cache128_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat_cache2048_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat_cache512_lookup512: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat_cache512_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat_cache512_lookup8: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat_no_text_cache2048_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "session_ts_flat_no_text_cache512_lookup64: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "verify_ts_dag: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "verify_ts_dag_no_text: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "verify_ts_flat: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "verify_ts_flat_no_text: frozen image",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ts_dag: authority checks and full canonical byte coverage",
+      "passed": true,
+      "detail": {
+        "generation": 64,
+        "calls_verified": 62089,
+        "nodes_verified": 4676376,
+        "canonical_bytes_verified": 35226017853,
+        "indexed_nodes_verified": 4676376,
+        "reverse_edges_verified": 12914289
+      }
+    },
+    {
+      "name": "ts_flat: authority checks and full canonical byte coverage",
+      "passed": true,
+      "detail": {
+        "generation": 64,
+        "calls_verified": 62089,
+        "nodes_verified": 4158578,
+        "canonical_bytes_verified": 35226017853,
+        "indexed_nodes_verified": 4158578,
+        "reverse_edges_verified": 21111002
+      }
+    },
+    {
+      "name": "ts_dag_no_text: authority checks and full canonical byte coverage",
+      "passed": true,
+      "detail": {
+        "generation": 64,
+        "calls_verified": 62089,
+        "nodes_verified": 4676376,
+        "canonical_bytes_verified": 35226017853,
+        "indexed_nodes_verified": 4676376,
+        "reverse_edges_verified": 12914289
+      }
+    },
+    {
+      "name": "ts_flat_no_text: authority checks and full canonical byte coverage",
+      "passed": true,
+      "detail": {
+        "generation": 64,
+        "calls_verified": 62089,
+        "nodes_verified": 4158578,
+        "canonical_bytes_verified": 35226017853,
+        "indexed_nodes_verified": 4158578,
+        "reverse_edges_verified": 21111002
+      }
+    },
+    {
+      "name": "only_unresolved_failure_is_DuckDB_build",
+      "passed": true,
+      "detail": [
+        {
+          "method": "duckdb",
+          "stage": "build"
+        }
+      ]
+    },
+    {
+      "name": "infrastructure_interruption_resolved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_complete_without_missing_values_filled_as_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_generator_matches_recorded_revision",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "browser_interactions_passed",
+      "passed": true,
+      "detail": 141
+    },
+    {
+      "name": "summary.json: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "README.md: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "interactive_report.html: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "main_metrics.csv: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "query_metrics.csv: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_metrics.csv: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sensitivity_metrics.csv: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sensitivity_query_metrics.csv: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "failures.json: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_qa/interaction_checks.json: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_qa/top.png: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_qa/resources.png: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_qa/query.png: artifact present",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_qa/sensitivity.png: artifact present",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "authority_verification": [
+    {
+      "method": "ts_dag",
+      "result": {
+        "generation": 64,
+        "calls_verified": 62089,
+        "nodes_verified": 4676376,
+        "canonical_bytes_verified": 35226017853,
+        "indexed_nodes_verified": 4676376,
+        "reverse_edges_verified": 12914289
+      }
+    },
+    {
+      "method": "ts_flat",
+      "result": {
+        "generation": 64,
+        "calls_verified": 62089,
+        "nodes_verified": 4158578,
+        "canonical_bytes_verified": 35226017853,
+        "indexed_nodes_verified": 4158578,
+        "reverse_edges_verified": 21111002
+      }
+    },
+    {
+      "method": "ts_dag_no_text",
+      "result": {
+        "generation": 64,
+        "calls_verified": 62089,
+        "nodes_verified": 4676376,
+        "canonical_bytes_verified": 35226017853,
+        "indexed_nodes_verified": 4676376,
+        "reverse_edges_verified": 12914289
+      }
+    },
+    {
+      "method": "ts_flat_no_text",
+      "result": {
+        "generation": 64,
+        "calls_verified": 62089,
+        "nodes_verified": 4158578,
+        "canonical_bytes_verified": 35226017853,
+        "indexed_nodes_verified": 4158578,
+        "reverse_edges_verified": 21111002
+      }
+    }
+  ],
+  "artifacts": {
+    "summary.json": "d3b1d821334fa7e17d917ae36ee07695ba11f04bec31d677cff0558c28d4f423",
+    "README.md": "5275892daba308cd54a6569512a30c1f0ecac482fa3dab1a6713e9b2aacb78fd",
+    "interactive_report.html": "94ff0e9b90d5973e043717808d8cce20dc11ebd6cd047cd43bcea10de1a0cc76",
+    "main_metrics.csv": "334e6d19785ebfc5648ed8f4ec4a5f08b715c656ebca3ec20188f611898b471e",
+    "query_metrics.csv": "5cd31081442b0ced4172f791c6c0023500033cc1819e913a0d922d866b87dbc4",
+    "task_metrics.csv": "c4fbea55836afa8708abaecb8b0b9440a6850c844615cd16170e213f1c687d2c",
+    "sensitivity_metrics.csv": "d3f4d51a1ef516bcfadb0dbd3b9622fc7db7ea8aeef8db313a04cf6deae1f8d0",
+    "sensitivity_query_metrics.csv": "b814df5383f499cd10b8c4906444f350e1dbe7c328b8502396366eb5e7d8dd8d",
+    "failures.json": "3bcb4bda6c2807d62f9a8c3815a57f926168e2ef9c65e08ac0a346f483805301",
+    "report_qa/interaction_checks.json": "aee7c59b10ea165bdb6838fb8708f9b8e4064d49428dc657edc00ca771c97aa1",
+    "report_qa/top.png": "d1e494768f0654e46a0c6124bf79825c641edb9cf3fd25e3fdbed431a060e6ba",
+    "report_qa/resources.png": "da19b1ae679839161df89d4e213b9792bb2566c55ddab3b3111af96171550fb5",
+    "report_qa/query.png": "c022ba36d7e002312e5b345776960ec3ea18d4c4250e554ad25c15fc17dd986a",
+    "report_qa/sensitivity.png": "66983614ccab6f8bb3abfac2c208e5b6bde22c47d912c1d2ba512154b5d73b73"
+  }
+}

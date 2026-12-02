@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "relocated_outside_original_workspace": true,
+  "original_project_paths_needed": false,
+  "commands": [
+    {
+      "command": [
+        "tools/check_artifact.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "analysis/export_tables.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "analysis/paper_plots/scripts/prepare_evidence.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "tools/benchmark.py",
+        "plan"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "tools/smoke.py",
+        "--binary",
+        "<externally-built-native-binary>"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "final_check": {
+    "passed": true,
+    "byte_identical_engine_code_and_manifest_files": 36,
+    "mapped_source_files": 93,
+    "main_configurations": 13,
+    "main_queries_per_success": 109,
+    "task_families": 18,
+    "sensitivity_settings": 18,
+    "verified_timed_measurement_rows": 2424,
+    "manifest_files": 144
+  },
+  "documentation_links_passed": true,
+  "symlinks": 0,
+  "archives": 0,
+  "private_database_files": 0
+}

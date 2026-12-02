@@ -1,0 +1,31 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=1.2cm]{geometry}
+\usepackage{tikz,pgfplots,amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,backgrounds}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\input{figures/styles}
+\newcommand{\system}{TrajStore}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1em}
+\begin{document}
+\pagestyle{empty}
+\section*{Serving resources: original full-workload measurements}
+\input{figures/resources}
+\par\medskip All successful methods; failed builds have no imputed zero metrics.
+\newpage
+\section*{Global literal retrieval and input-unit reuse}
+\input{figures/query_totals}
+\par\medskip Twelve original text requests and one reuse request. Single-run evidence.
+\bigskip\par
+\input{figures/literals}
+\newpage
+\section*{Runtime cache: second pass in the same worker}
+\input{figures/cache}
+\par\medskip Fixed persisted stores and fixed lookup cache. Residency is measured after both passes.
+\newpage
+\section*{Storage breakdown and trigram ablation}
+\begin{minipage}{.48\textwidth}\input{figures/components}\end{minipage}\hfill
+\begin{minipage}{.48\textwidth}\input{figures/trigram}\end{minipage}
+\par\medskip Trigram on/off is a separate persistent-index intervention, not a runtime budget change.
+\end{document}

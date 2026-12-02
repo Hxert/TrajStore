@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.4cm},
+  width=0.445\textwidth,height=4.4cm,methodaxis,ymin=0]
+\nextgroupplot[ylabel={Serving storage (GiB)},ymax=28,title={(a) Complete serving footprint},ybar,/pgf/bar width=7pt]
+\addplot[fill=dagblue,draw=dagblue] table[x=x,y=storage,col sep=comma]{generated/main.csv};
+\nextgroupplot[ylabel={Query memory (GiB)},ymax=16,title={(b) Query-phase sampled peaks},
+  ybar,/pgf/bar width=3.2pt,legend style={at={(0.5,0.98)},anchor=north,legend columns=1}]
+\addplot[fill=dagblue,draw=dagblue] table[x=x,y=anon,col sep=comma]{generated/main.csv};
+\addplot[fill=flatorange!65,draw=flatorange] table[x=x,y=total,col sep=comma]{generated/main.csv};
+\legend{Anonymous + shared,Cgroup total}
+\end{groupplot}
+\end{tikzpicture}

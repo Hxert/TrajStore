@@ -1,0 +1,19 @@
+\begin{tikzpicture}[node distance=0.56cm]
+\node[flowbox,text width=2.65cm] (calls) {Canonical call records\\input / output / metadata};
+\node[flowbox,text width=2.65cm,right=of calls] (share) {Trajectory-local interning\\typed values + sequences};
+\node[flowbox,text width=2.65cm,right=of share] (files) {Immutable compressed pages\\catalogs + committed roots};
+\node[flowbox,text width=2.65cm,right=of files] (lookup) {Paged lookup database\\scope / grams / placements};
+\draw[flowarrow] (calls) -- (share);
+\draw[flowarrow] (share) -- (files);
+\draw[flowarrow] (files) -- (lookup);
+\node[flowbox,fill=lightgreen,text width=2.65cm,below=1.0cm of calls] (query) {Query scope and operation\\restore / search / aggregate};
+\node[flowbox,fill=lightgreen,text width=2.65cm,right=of query] (ops) {Exact query operators\\candidate and scope selection};
+\node[flowbox,fill=lightgreen,text width=2.65cm,right=of ops] (cache) {On-demand page/node reader\\decoded-cache budget $B$};
+\node[flowbox,fill=lightgreen,text width=2.65cm,right=of cache] (output) {Complete ordered output\\call IDs / paths / offsets};
+\draw[flowarrow] (query) -- (ops);
+\draw[flowarrow] (ops) -- (cache);
+\draw[flowarrow] (cache) -- (output);
+\draw[flowarrow] (files.south) -- node[right,font=\scriptsize]{page reads} (cache.north);
+\draw[flowarrow] (lookup.south) -- ++(0,-0.35) -| (ops.north);
+\node[font=\scriptsize,anchor=south] at ($(ops.north)+(1.0,0.6)$) {lookup reads};
+\end{tikzpicture}

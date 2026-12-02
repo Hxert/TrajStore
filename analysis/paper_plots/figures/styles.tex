@@ -1,0 +1,32 @@
+\definecolor{dagblue}{HTML}{1F5A85}
+\definecolor{flatorange}{HTML}{C56A20}
+\definecolor{pgpurple}{HTML}{704390}
+\definecolor{pqgreen}{HTML}{26704D}
+\definecolor{lightblue}{HTML}{DEEAF2}
+\definecolor{lightgreen}{HTML}{E5F0E8}
+\definecolor{grayfill}{HTML}{E9ECEF}
+\pgfplotsset{
+  paperaxis/.style={
+    font=\fontsize{8}{9}\selectfont,
+    label style={font=\fontsize{8}{9}\selectfont},
+    tick label style={font=\fontsize{8}{9}\selectfont},
+    title style={font=\fontsize{8}{9}\selectfont},
+    legend style={font=\fontsize{8}{9}\selectfont,draw=none,fill=none},
+    axis lines=left, tick align=outside,
+    ymajorgrids,grid style={gray!18},scaled ticks=false,
+    enlarge x limits=0.07,
+    /pgf/number format/1000 sep={},
+  },
+  methodaxis/.style={
+    paperaxis,xtick=data,
+    xticklabels={DAG,Flat,PG-S,PG-P,PQ,Zstd,CAS,CAS-Z,R1,R4,RS,R1024},
+    x tick label style={rotate=48,anchor=east,font=\fontsize{8}{9}\selectfont},
+  },
+  dline/.style={dagblue,thick,mark=*,mark size=1.6pt},
+  fline/.style={flatorange,thick,dashed,mark=square*,mark size=1.6pt},
+}
+\tikzset{
+  flowbox/.style={draw=dagblue!65,fill=lightblue,rounded corners=2pt,
+    align=center,inner sep=5pt,font=\fontsize{8}{9}\selectfont},
+  flowarrow/.style={-{Latex[length=2mm]},semithick,draw=dagblue!80},
+}

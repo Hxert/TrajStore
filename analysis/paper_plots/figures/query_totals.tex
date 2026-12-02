@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.4cm},
+  width=0.445\textwidth,height=4.25cm,methodaxis,ymode=log,ymin=1,
+  ytick={1,10,100,1000},
+  ybar,/pgf/bar width=7pt]
+\nextgroupplot[ylabel={Elapsed time (s)},title={(a) Global text retrieval: 12 requests}]
+\addplot[fill=dagblue,draw=dagblue] table[x=x,y=search,col sep=comma]{generated/main.csv};
+\nextgroupplot[ylabel={Elapsed time (s)},title={(b) Unit-reuse aggregation: one request}]
+\addplot[fill=flatorange,draw=flatorange] table[x=x,y=reuse,col sep=comma]{generated/main.csv};
+\end{groupplot}
+\end{tikzpicture}

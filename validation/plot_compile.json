@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "pages": 4,
+  "compiler": "pdfLaTeX via latexmk",
+  "warnings_about_missing_references_or_overflow": false,
+  "pdf_distributed": false,
+  "source": "analysis/paper_plots/plots.tex",
+  "data_source": "analysis/paper_plots/evidence/paper_data.json"
+}

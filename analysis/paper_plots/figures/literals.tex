@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+\begin{axis}[paperaxis,width=0.98\textwidth,height=4.2cm,ymode=log,
+  ylabel={Query time (ms)},xtick=data,
+  xticklabels={L1,L2,L3,M1,M2,M3,H1,H2,H3,A1,A2,A3},
+  legend style={at={(0.5,1.03)},anchor=south,legend columns=4},
+  ymin=1,ymax=200000]
+\addplot[dline] table[x=x,y=dag,col sep=comma]{generated/literals.csv};
+\addplot[fline] table[x=x,y=flat,col sep=comma]{generated/literals.csv};
+\addplot[pgpurple,thick,mark=triangle*,mark size=1.8pt] table[x=x,y=pg,col sep=comma]{generated/literals.csv};
+\addplot[pqgreen,thick,densely dotted,mark=diamond*,mark size=1.8pt] table[x=x,y=pq,col sep=comma]{generated/literals.csv};
+\legend{TrajStore DAG,TrajStore flat,PostgreSQL shared,Parquet}
+\end{axis}
+\end{tikzpicture}

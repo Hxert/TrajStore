@@ -1,0 +1,219 @@
+{
+  "study": "repaired_current_1000_single_run_and_cache_sensitivity",
+  "dataset": "private_agent_scale_v2",
+  "tier": 1000,
+  "seed": 1701,
+  "methods": [
+    "ts_dag",
+    "ts_flat",
+    "postgres_shared",
+    "postgres",
+    "duckdb",
+    "parquet",
+    "file_zstd",
+    "agentfootprint_cas",
+    "agentfootprint_cas_zstd",
+    "rstore_bu_k1_c256",
+    "rstore_bu_k4_c256",
+    "rstore_sh_k4_c256",
+    "rstore_bu_k4_c1024"
+  ],
+  "method_definitions": [
+    {
+      "id": "ts_dag",
+      "role": "proposed",
+      "primary_search_plan": "scope_first",
+      "extra_search_plans": [
+        "content_first"
+      ]
+    },
+    {
+      "id": "ts_flat",
+      "role": "representation_control",
+      "primary_search_plan": "scope_first",
+      "extra_search_plans": [
+        "content_first"
+      ]
+    },
+    {
+      "id": "postgres",
+      "role": "general_system",
+      "cursor_tuple_fraction": 1.0,
+      "content_index": "pg_trgm_GIN_plus_exact_leaf_residual"
+    },
+    {
+      "id": "postgres_shared",
+      "role": "general_shared_layout",
+      "cursor_tuple_fraction": 1.0,
+      "content_index": "pg_trgm_GIN_plus_exact_leaf_residual",
+      "primary_search_plan": "scope_first",
+      "extra_search_plans": [
+        "content_first"
+      ]
+    },
+    {
+      "id": "duckdb",
+      "role": "general_system"
+    },
+    {
+      "id": "parquet",
+      "role": "columnar_file"
+    },
+    {
+      "id": "file_zstd",
+      "role": "per_call_compression"
+    },
+    {
+      "id": "agentfootprint_cas",
+      "role": "author_CAS_core_plus_exact_query_adapter"
+    },
+    {
+      "id": "agentfootprint_cas_zstd",
+      "role": "author_CAS_core_plus_skeleton_compression_control"
+    },
+    {
+      "id": "rstore_bu_k1_c256",
+      "role": "version_layout",
+      "algorithm": "bottom_up",
+      "k": 1,
+      "chunk_bytes": 262144
+    },
+    {
+      "id": "rstore_bu_k4_c256",
+      "role": "version_layout",
+      "algorithm": "bottom_up",
+      "k": 4,
+      "chunk_bytes": 262144
+    },
+    {
+      "id": "rstore_sh_k4_c256",
+      "role": "version_layout",
+      "algorithm": "shingles",
+      "k": 4,
+      "chunk_bytes": 262144
+    },
+    {
+      "id": "rstore_bu_k4_c1024",
+      "role": "version_layout",
+      "algorithm": "bottom_up",
+      "k": 4,
+      "chunk_bytes": 1048576
+    }
+  ],
+  "source_calls": 62089,
+  "candidate": "Current root TrajStore 0.5.3 paged development version after engineering recovery; runtime payload and lookup cache settings are the only new engine changes.",
+  "resources": {
+    "cpus": 8,
+    "memory_gib": 16,
+    "swap": 0,
+    "postgres_client_and_server": "one shared cgroup"
+  },
+  "build_repetitions": 1,
+  "query_sessions": 1,
+  "cycles_per_session": 1,
+  "requests_per_method": 109,
+  "legacy_requests": 84,
+  "analytical_requests": 25,
+  "native_plan": "auto",
+  "postgres_shared_plan": "content_first",
+  "query_order": "Random(1701) shuffled frozen request order; identical across methods",
+  "warmups": 0,
+  "automatic_retries": false,
+  "query_outputs": "Full buffered temporary-file outputs; complete SHA/row/byte comparison after timing. No second query for validation.",
+  "query_time": "Includes serialization, framed native transport where applicable, buffered scratch output. Excludes post-query SHA reading.",
+  "readiness": "Source cohort reused. Every method pays its own conversion and all import/index/repack costs. Baselines derive analytical tables in the charged parts-conversion child. Native analytical preparation is timed and reported separately on every open.",
+  "native_cache": "Payload/node cache 512 MiB default; redb lookup cache 64 MiB separate; lazy complete analytical indexes are not bounded by payload cache. Budget is not RSS.",
+  "engine_settings": {
+    "duckdb_buffer_memory_limit": "12GiB",
+    "duckdb_build_threads": 2,
+    "duckdb_query_threads": 8,
+    "duckdb_preserve_insertion_order": false,
+    "postgres_shared_buffers": "3GB",
+    "postgres_work_mem": "64MB",
+    "paper_cache": "64MiB"
+  },
+  "engine_settings_reason": "A buffer manager budget inside the total 16 GiB allows spilling; -1 previously disabled spilling. Threads chosen before measurements, no outcome-driven tuning.",
+  "sensitivity": {
+    "payload_cache_mib": [
+      0,
+      128,
+      512,
+      1024,
+      2048
+    ],
+    "lookup_cache_mib": [
+      8,
+      64,
+      512
+    ],
+    "lookup_sweep_fixed_payload_mib": 512,
+    "no_text_cache_mib": [
+      512,
+      2048
+    ],
+    "layouts": [
+      "DAG",
+      "flat"
+    ],
+    "parameters": [
+      "runtime decoded payload/node cache budget",
+      "runtime lookup-page cache budget",
+      "persistent general trigram candidate index enabled/disabled"
+    ],
+    "store_reuse": "Indexed budgets share the same stores with unchanged contents and format. Two separately built no-text stores measure the real disk/index tradeoff.",
+    "sessions_per_setting": 1,
+    "cycles_per_session": 2,
+    "requests_per_cycle": 31,
+    "first_cycle": "First selected workload after complete ready/analytical preparation, not claimed as OS-cold.",
+    "second_cycle": "Same requests on the same live worker, no restart.",
+    "cache_is_not_disk": "A reader cache does not change persistent bytes; no-text index is the disk-space intervention.",
+    "selection": {
+      "qids": [
+        "q000",
+        "q010",
+        "q030",
+        "q046",
+        "q058",
+        "q059",
+        "q060",
+        "q061",
+        "q062",
+        "q063",
+        "q064",
+        "q065",
+        "q066",
+        "q067",
+        "q068",
+        "q069",
+        "q070",
+        "q071",
+        "q082",
+        "q083",
+        "a000",
+        "a004",
+        "a005",
+        "a006",
+        "a009",
+        "a012",
+        "a014",
+        "a016",
+        "a018",
+        "a020",
+        "a023"
+      ],
+      "selection": "All 12 frozen global literal searches and T11; first request in every other template/mode, first two T08; selected by ID before timings."
+    }
+  },
+  "memory": "External 10 ms RSS sampler; cgroup current/peak/anon+shmem/file; process PSS outside timing; startup, query, validation, idle phase peaks. Shared-page summed RSS is not unique physical memory.",
+  "limitations": [
+    "One trial per method: no confidence intervals or variance claims.",
+    "Filesystem cache is not forcibly dropped; launch/first/warm semantics are reported separately.",
+    "Query-container kernel peak includes startup/validation; phase sampled peaks are also reported.",
+    "Analytical facts use repaired recorded-analytics-v1, not all previously proposed application questions."
+  ],
+  "failure_policy": "Record method-specific resource or correctness failures, retain evidence, continue independent methods; never rank incorrect outputs.",
+  "historical_preservation": true,
+  "source_downloads": false,
+  "release_promotion": false,
+  "input_output_time_caps": null
+}

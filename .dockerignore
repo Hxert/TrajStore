@@ -1,0 +1,10 @@
+target
+.runs
+.venv
+**/__pycache__
+**/.DS_Store
+evidence
+provenance
+validation
+analysis
+docs
